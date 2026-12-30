@@ -1,0 +1,67 @@
+@import "@opalacorp/ametista/styles.css";
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+
+  /* Golden Ratio (phi = 1.618) Palette — Biotratos
+   * 61.8% Warm neutrals (inspired by Bronze/Cocoa cross)
+   * 23.6% Core brand (Magenta "BIO" + Forest Green "FARMÁCIA DE MANIPULAÇÃO")
+   * 14.6% Fresh accents (Lime "TRATOS" + Bronze details)
+   */
+
+  /* Core semantic tokens for @opalacorp/ametista */
+  --am-color-background: #fdfbf9;
+  --am-color-surface: #ffffff;
+  --am-color-surface-muted: #f7f1f3;
+  --am-color-foreground: #23181c;
+  --am-color-muted: #5e4b42;
+  --am-color-border: #e5dbd4;
+
+  /* Primary: Magenta from "BIO" & top of cross (#b01050) */
+  --am-color-primary: #b01050;
+  --am-color-primary-hover: #8f0c41;
+  --am-color-primary-active: #6f0832;
+  --am-color-primary-fg: #ffffff;
+
+  /* Secondary: Soft botanical green / forest green from tagline (#0a6638) */
+  --am-color-secondary: #eaf5ee;
+  --am-color-secondary-hover: #d3eadb;
+  --am-color-secondary-fg: #0a6638;
+
+  /* Feedback & focus */
+  --am-color-success: #0a6638;
+  --am-color-success-surface: #eaf5ee;
+  --am-color-focus: #b01050;
+  --am-color-backdrop: rgb(35 24 28 / 52%);
+
+  /* Extended Biotratos Golden Ratio tokens */
+  --bt-magenta: #b01050;
+  --bt-magenta-bright: #d00050;
+  --bt-magenta-deep: #801050;
+  --bt-magenta-soft: #fbf0f4;
+
+  --bt-lime: #98c11a;
+  --bt-lime-deep: #74960d;
+  --bt-lime-soft: #f4f9e6;
+
+  --bt-forest: #0a6638;
+  --bt-forest-deep: #074727;
+  --bt-forest-soft: #eaf5ee;
+
+  --bt-bronze: #8c6b4a;
+  --bt-bronze-deep: #624a32;
+  --bt-bronze-soft: #f5efe9;
+
+  --bt-phi: 1.618;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Fix @opalacorp/ametista Input cascade where px-* overrides pl-10 with leading prefix icons */
+#faq input[type="search"],
+div.relative:has(> span.pointer-events-none.left-3\.5) > input {
+  padding-left: 2.75rem;
+}
