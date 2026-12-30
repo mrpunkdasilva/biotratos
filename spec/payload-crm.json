@@ -1,0 +1,51 @@
+{
+  "nome": "Biotratos Farmácia de Manipulação",
+  "endereco": "Av. Quatorze de Dezembro, 226 - Centro / Loteamento Cresciúma, Caieiras - SP, 07700-170",
+  "telefone": "+55 11 97497-4976",
+  "site": "https://www.biotratos.com.br/",
+  "email": "contato@biotratos.com.br",
+  "avaliacao": 4.8,
+  "categoria": "farmacia de manipulacao",
+  "fonte": "curadoria-4p",
+  "status": "novo",
+  "tags": ["site-ruim", "prioridade-p2", "go", "r26-w53-caieiras-farmacia"],
+  "valorEstimado": 3500,
+  "score": 68,
+  "grade": "B",
+  "scoreBreakdown": {
+    "industryMatch": 25,
+    "companySize": 10,
+    "roleFit": 0,
+    "seniority": 0,
+    "dealSize": 15,
+    "hasWebsite": 13,
+    "hasPhone": 5
+  },
+  "notas": [
+    {
+      "texto": "Curadoria 4P concluída em 2026-12-29. Veredito GO (Matriz P2). Nota 4,8 no Google (~44-45 avaliações). Dor: site atual apresenta categorias vazias/indisponíveis e depende de orçamento manual no WhatsApp. Nota: score do CRM não ordena fila (decisão 003).",
+      "criadoEm": "2026-12-29T21:40:00.000Z",
+      "autor": "curadoria-4p-lead"
+    }
+  ],
+  "followUps": [
+    {
+      "titulo": "WA D0 — primeira abordagem com prévia do e-commerce",
+      "data": "2026-12-30",
+      "status": "pendente",
+      "criadoEm": "2026-12-29T21:40:00.000Z"
+    }
+  ],
+  "camposCustomizados": {
+    "cnpj": "05.492.361/0001-16",
+    "razaoSocial": "Bioquimic Indústria e Comércio de Cosméticos Ltda.",
+    "prioridade": "P2",
+    "veredito": "GO",
+    "produtoRecomendado": "E-commerce farmacêutico + envio de receita no WhatsApp (Next.js + MongoDB + Ametista)",
+    "ticketFaixa": "R$ 1.500–3.500",
+    "decisor": "a confirmar",
+    "confiancaGeral": "alta",
+    "fontes": "biotratos.com.br; ondemanipular.com.br; bula.com.br; ibge.gov.br",
+    "spec": "projects/biotratos/spec/4p-software.md"
+  }
+}
