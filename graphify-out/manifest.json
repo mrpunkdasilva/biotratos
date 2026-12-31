@@ -1,0 +1,614 @@
+{
+  "spec/payload-crm.json": {
+    "mtime": 1798580216.086007,
+    "seen": 1798753784.018775,
+    "ast_hash": "b2ae0110630cdbe146a5b0551e73da60",
+    "semantic_hash": ""
+  },
+  "web/.storybook/main.ts": {
+    "mtime": 1798600670.30411,
+    "seen": 1798753784.0187805,
+    "ast_hash": "ffb1e5d7a1b4b1a9223fa45389ea0a41",
+    "semantic_hash": ""
+  },
+  "web/.storybook/preview.tsx": {
+    "mtime": 1798600671.31816,
+    "seen": 1798753784.0187836,
+    "ast_hash": "0a4df01ffa78a4a576c80aa1febd9eb7",
+    "semantic_hash": ""
+  },
+  "web/app/api/analytics/route.ts": {
+    "mtime": 1798600708.3149855,
+    "seen": 1798753784.018786,
+    "ast_hash": "68da9690fb0463e1d24a95e8600cfc75",
+    "semantic_hash": ""
+  },
+  "web/app/api/auth/login/route.ts": {
+    "mtime": 1798747095.222963,
+    "seen": 1798753784.018788,
+    "ast_hash": "ea9b182a0d9abb8299b593ec45041bba",
+    "semantic_hash": ""
+  },
+  "web/app/api/auth/logout/route.ts": {
+    "mtime": 1798747095.223183,
+    "seen": 1798753784.0187905,
+    "ast_hash": "f426edfbfd62d28c0e8c754db3a37c55",
+    "semantic_hash": ""
+  },
+  "web/app/api/auth/me/route.ts": {
+    "mtime": 1798747095.2232847,
+    "seen": 1798753784.0187926,
+    "ast_hash": "9666db9c48a9f8a0431091c65c0a72cd",
+    "semantic_hash": ""
+  },
+  "web/app/api/auth/register/route.ts": {
+    "mtime": 1798747095.2233632,
+    "seen": 1798753784.0188062,
+    "ast_hash": "899c8e4400e13f101d3c6b80e8566c88",
+    "semantic_hash": ""
+  },
+  "web/app/api/cep/[cep]/route.ts": {
+    "mtime": 1798599618.4952543,
+    "seen": 1798753784.0188093,
+    "ast_hash": "2d7392fadd7aa080ee3b8b5f77468210",
+    "semantic_hash": ""
+  },
+  "web/app/api/health/route.ts": {
+    "mtime": 1798580290.016863,
+    "seen": 1798753784.0188115,
+    "ast_hash": "4f26029861a67bb11bc276f4d633e644",
+    "semantic_hash": ""
+  },
+  "web/app/api/orders/route.ts": {
+    "mtime": 1798600566.9050083,
+    "seen": 1798753784.0188127,
+    "ast_hash": "d9c1d562bede196d40482ab23acc8d0e",
+    "semantic_hash": ""
+  },
+  "web/app/api/products/route.ts": {
+    "mtime": 1798600566.9890125,
+    "seen": 1798753784.0188153,
+    "ast_hash": "bbcc415911492a257badc4756b41f8b4",
+    "semantic_hash": ""
+  },
+  "web/app/api/quotes/route.ts": {
+    "mtime": 1798600567.1360197,
+    "seen": 1798753784.0188165,
+    "ast_hash": "2bb5ea1fd82beb8d5090b40598ed70f5",
+    "semantic_hash": ""
+  },
+  "web/app/checkout/loading.tsx": {
+    "mtime": 1798598995.227447,
+    "seen": 1798753784.0188181,
+    "ast_hash": "27da038b23e22cad8409388a0a4d249e",
+    "semantic_hash": ""
+  },
+  "web/app/checkout/page.tsx": {
+    "mtime": 1798599603.5715187,
+    "seen": 1798753784.018819,
+    "ast_hash": "b61f3de43e699dcc36f6c8534a89533a",
+    "semantic_hash": ""
+  },
+  "web/app/layout.tsx": {
+    "mtime": 1798600709.3230352,
+    "seen": 1798753784.01882,
+    "ast_hash": "551cd043d7f499c917d18dca36521db0",
+    "semantic_hash": ""
+  },
+  "web/app/loading.tsx": {
+    "mtime": 1798598994.4264073,
+    "seen": 1798753784.0188215,
+    "ast_hash": "57a9054c9560fd426f2a9f297b63fafa",
+    "semantic_hash": ""
+  },
+  "web/app/login/page.tsx": {
+    "mtime": 1798747095.2233632,
+    "seen": 1798753784.018823,
+    "ast_hash": "4611779fa08b2b36dd265bb35838cb52",
+    "semantic_hash": ""
+  },
+  "web/app/loja/loading.tsx": {
+    "mtime": 1798598994.6614192,
+    "seen": 1798753784.0188239,
+    "ast_hash": "50a47924f97d921e019c89f085b1374c",
+    "semantic_hash": ""
+  },
+  "web/app/loja/page.tsx": {
+    "mtime": 1798599601.532418,
+    "seen": 1798753784.0188253,
+    "ast_hash": "85a8c275bde4552893baad738eeea940",
+    "semantic_hash": ""
+  },
+  "web/app/manifest.ts": {
+    "mtime": 1798600567.2350247,
+    "seen": 1798753784.0188262,
+    "ast_hash": "cab4fe07f1501d1015643bb0fc1c34c5",
+    "semantic_hash": ""
+  },
+  "web/app/page.tsx": {
+    "mtime": 1798599600.535369,
+    "seen": 1798753784.0188272,
+    "ast_hash": "798b831a6a796fd13ed8ef133e0c911b",
+    "semantic_hash": ""
+  },
+  "web/app/privacidade/page.tsx": {
+    "mtime": 1798637164.6972282,
+    "seen": 1798753784.0188293,
+    "ast_hash": "5553c9adf32ad83c8bc57261662b7df9",
+    "semantic_hash": ""
+  },
+  "web/app/receita/loading.tsx": {
+    "mtime": 1798598994.9374328,
+    "seen": 1798753784.0188305,
+    "ast_hash": "11027511962be745d0099f3d8cc92ca3",
+    "semantic_hash": ""
+  },
+  "web/app/receita/page.tsx": {
+    "mtime": 1798599602.5334675,
+    "seen": 1798753784.0188313,
+    "ast_hash": "503e6693110f644d752cf510e2bac5d4",
+    "semantic_hash": ""
+  },
+  "web/app/robots.ts": {
+    "mtime": 1798599843.4833448,
+    "seen": 1798753784.0188324,
+    "ast_hash": "7072ef937097548d43348f6cf177b686",
+    "semantic_hash": ""
+  },
+  "web/app/sitemap.ts": {
+    "mtime": 1798600567.726049,
+    "seen": 1798753784.0188332,
+    "ast_hash": "05e775697f6a7a9365151a6918c3ee95",
+    "semantic_hash": ""
+  },
+  "web/components/analytics-tracker.tsx": {
+    "mtime": 1798600693.4442518,
+    "seen": 1798753784.0188344,
+    "ast_hash": "838e11a0b024f3bef5b59c345601994f",
+    "semantic_hash": ""
+  },
+  "web/components/auth-provider.tsx": {
+    "mtime": 1798747095.2235627,
+    "seen": 1798753784.0188358,
+    "ast_hash": "434bbd020472857331aff43448195f0c",
+    "semantic_hash": ""
+  },
+  "web/components/biotratos-checkout-page.tsx": {
+    "mtime": 1798601077.7592137,
+    "seen": 1798753784.018837,
+    "ast_hash": "8ea3b1a3c50093a420947819b0314103",
+    "semantic_hash": ""
+  },
+  "web/components/biotratos-landing.tsx": {
+    "mtime": 1798601076.833168,
+    "seen": 1798753784.0188377,
+    "ast_hash": "8219672a67626c70cc65689fe83d331f",
+    "semantic_hash": ""
+  },
+  "web/components/biotratos-login-page.tsx": {
+    "mtime": 1798747095.223646,
+    "seen": 1798753784.018839,
+    "ast_hash": "4e0936c225712bd3194e7430c44ea1ce",
+    "semantic_hash": ""
+  },
+  "web/components/biotratos-prescription-page.tsx": {
+    "mtime": 1798601078.0969102,
+    "seen": 1798753784.0188398,
+    "ast_hash": "fae5bc37c4f73664375eba6d62cd37c8",
+    "semantic_hash": ""
+  },
+  "web/components/biotratos-privacy-page.tsx": {
+    "mtime": 1798637164.4972184,
+    "seen": 1798753784.0188408,
+    "ast_hash": "97ea526fba90acebe6e21d115e7cf920",
+    "semantic_hash": ""
+  },
+  "web/components/biotratos-product-card.tsx": {
+    "mtime": 1798601077.07418,
+    "seen": 1798753784.0188417,
+    "ast_hash": "12f5843ef40badd74bd85692ece645aa",
+    "semantic_hash": ""
+  },
+  "web/components/biotratos-shop.tsx": {
+    "mtime": 1798601077.257189,
+    "seen": 1798753784.0188427,
+    "ast_hash": "c9eca47d86460e76545adfd0e2071c7d",
+    "semantic_hash": ""
+  },
+  "web/components/cep-address-fields.tsx": {
+    "mtime": 1798747087.5513768,
+    "seen": 1798753784.0188437,
+    "ast_hash": "04369b5f78950a2ab4142c33ea513ac9",
+    "semantic_hash": ""
+  },
+  "web/components/motion-effects.tsx": {
+    "mtime": 1798747087.5515008,
+    "seen": 1798753784.0188448,
+    "ast_hash": "474a36d98f2575bfad3d98cdbd256fa0",
+    "semantic_hash": ""
+  },
+  "web/components/providers.tsx": {
+    "mtime": 1798747095.2185194,
+    "seen": 1798753784.018846,
+    "ast_hash": "7c697bd7add95c8544e1ecb3bfbeb88b",
+    "semantic_hash": ""
+  },
+  "web/components/site-footer.tsx": {
+    "mtime": 1798637012.5447068,
+    "seen": 1798753784.018847,
+    "ast_hash": "9e644234aecb580dc5b89ce3d59b454a",
+    "semantic_hash": ""
+  },
+  "web/components/site-header.tsx": {
+    "mtime": 1798747095.2186258,
+    "seen": 1798753784.018848,
+    "ast_hash": "ba474462bc7e03f449769f2d5e30f4ef",
+    "semantic_hash": ""
+  },
+  "web/components/skeleton-image.tsx": {
+    "mtime": 1798747087.5515933,
+    "seen": 1798753784.0188491,
+    "ast_hash": "2d17b8c8cc471279f14deb5c35f2c2d7",
+    "semantic_hash": ""
+  },
+  "web/components/skeletons.tsx": {
+    "mtime": 1798637013.2667425,
+    "seen": 1798753784.01885,
+    "ast_hash": "91a040d3eb6a2f9bbe2f45979ddfdb9c",
+    "semantic_hash": ""
+  },
+  "web/e2e/a11y-perf.spec.ts": {
+    "mtime": 1798600699.306541,
+    "seen": 1798753784.0188527,
+    "ast_hash": "6f467f2e8cd34099602e4c5b2cc1a210",
+    "semantic_hash": ""
+  },
+  "web/e2e/smoke.spec.ts": {
+    "mtime": 1798600698.3054917,
+    "seen": 1798753784.0188537,
+    "ast_hash": "d62a96a6b432f6b014804c96f335340a",
+    "semantic_hash": ""
+  },
+  "web/lib/analytics.ts": {
+    "mtime": 1798600691.5331576,
+    "seen": 1798753784.0188549,
+    "ast_hash": "10da71c84b9c8160824b408db1fa3a39",
+    "semantic_hash": ""
+  },
+  "web/lib/auth.ts": {
+    "mtime": 1798599895.4949086,
+    "seen": 1798753784.0188556,
+    "ast_hash": "2093b26d91c042cccef1ece4b57603e0",
+    "semantic_hash": ""
+  },
+  "web/lib/catalog-seed.ts": {
+    "mtime": 1798600383.6949737,
+    "seen": 1798753784.0188568,
+    "ast_hash": "7c796dccbcd453fe945a24b8950cb0f0",
+    "semantic_hash": ""
+  },
+  "web/lib/catalog-service.ts": {
+    "mtime": 1798599844.484394,
+    "seen": 1798753784.0188577,
+    "ast_hash": "7240c04afff833976a59f8cf627d6c35",
+    "semantic_hash": ""
+  },
+  "web/lib/format.ts": {
+    "mtime": 1798599620.4953527,
+    "seen": 1798753784.0188587,
+    "ast_hash": "08bc97d73ae50f7ba00d40bc2c1555c3",
+    "semantic_hash": ""
+  },
+  "web/lib/mongodb.ts": {
+    "mtime": 1798747095.2187476,
+    "seen": 1798753784.0188599,
+    "ast_hash": "2907f11a798095f28b45b222f0f7afab",
+    "semantic_hash": ""
+  },
+  "web/lib/rate-limit.ts": {
+    "mtime": 1798600566.7450006,
+    "seen": 1798753784.0188606,
+    "ast_hash": "75c8b1cdb78560b63f52d8085ac9dc97",
+    "semantic_hash": ""
+  },
+  "web/lib/request-body.ts": {
+    "mtime": 1798599896.499958,
+    "seen": 1798753784.0188615,
+    "ast_hash": "be21d2927ec512353acff28465ba0eaf",
+    "semantic_hash": ""
+  },
+  "web/lib/session.ts": {
+    "mtime": 1798747095.2237246,
+    "seen": 1798753784.0188625,
+    "ast_hash": "916b6226e78afc36bd0e0d7ecc87d782",
+    "semantic_hash": ""
+  },
+  "web/lib/site-config.ts": {
+    "mtime": 1798597425.418783,
+    "seen": 1798753784.0188637,
+    "ast_hash": "ad76cfebff869be410c41b1ebb5d2f12",
+    "semantic_hash": ""
+  },
+  "web/lib/types.ts": {
+    "mtime": 1798747095.2188358,
+    "seen": 1798753784.0188646,
+    "ast_hash": "3696b5be1595630ac44599da779cd144",
+    "semantic_hash": ""
+  },
+  "web/next.config.ts": {
+    "mtime": 1798600382.9591174,
+    "seen": 1798753784.0188656,
+    "ast_hash": "cc9fdfc1280884bbfad305a6477bcabe",
+    "semantic_hash": ""
+  },
+  "web/package.json": {
+    "mtime": 1798747087.5522983,
+    "seen": 1798753784.0188668,
+    "ast_hash": "396c88a0c4c1928409be39b97214e8b3",
+    "semantic_hash": ""
+  },
+  "web/playwright.config.ts": {
+    "mtime": 1798600696.6534102,
+    "seen": 1798753784.0188675,
+    "ast_hash": "cf3ef3000247e29b5f0e05ca63851def",
+    "semantic_hash": ""
+  },
+  "web/postcss.config.mjs": {
+    "mtime": 1798580225.8134868,
+    "seen": 1798753784.0188684,
+    "ast_hash": "239f3ebf717465dc636818a1a619398d",
+    "semantic_hash": ""
+  },
+  "web/scripts/seed.mjs": {
+    "mtime": 1798580575.7567472,
+    "seen": 1798753784.0188692,
+    "ast_hash": "32ce846f8b62e57ebc28e46a40ee8d61",
+    "semantic_hash": ""
+  },
+  "web/stories/BiotratosProductCard.stories.tsx": {
+    "mtime": 1798600679.3055542,
+    "seen": 1798753784.0188704,
+    "ast_hash": "cc81c15d2bd495c231de436aac57b246",
+    "semantic_hash": ""
+  },
+  "web/stories/CepAddressFields.stories.tsx": {
+    "mtime": 1798600673.3082583,
+    "seen": 1798753784.0188713,
+    "ast_hash": "30fa6a73230995e0e122ed5d4ec4e1ae",
+    "semantic_hash": ""
+  },
+  "web/stories/SiteFooter.stories.tsx": {
+    "mtime": 1798600676.3134065,
+    "seen": 1798753784.018872,
+    "ast_hash": "ae2ce25696208c508815b282671168da",
+    "semantic_hash": ""
+  },
+  "web/stories/SiteHeader.stories.tsx": {
+    "mtime": 1798600675.3373585,
+    "seen": 1798753784.018873,
+    "ast_hash": "def02548b98bf8b296f313f81652c0ec",
+    "semantic_hash": ""
+  },
+  "web/stories/SkeletonImage.stories.tsx": {
+    "mtime": 1798600674.3113077,
+    "seen": 1798753784.0188742,
+    "ast_hash": "b726191a666423735bb1a20d4e7915e6",
+    "semantic_hash": ""
+  },
+  "web/tests/a11y/pages-a11y.test.tsx": {
+    "mtime": 1798600733.4392252,
+    "seen": 1798753784.0188751,
+    "ast_hash": "c6a9d3612ea90fad49f70aecc09a812c",
+    "semantic_hash": ""
+  },
+  "web/tests/catalog.test.tsx": {
+    "mtime": 1798598924.6319544,
+    "seen": 1798753784.018876,
+    "ast_hash": "c96a863a77461e4c81805e05eb5074ae",
+    "semantic_hash": ""
+  },
+  "web/tests/component/cep-address-fields.test.tsx": {
+    "mtime": 1798747087.552472,
+    "seen": 1798753784.018877,
+    "ast_hash": "01e0c077181a92fa583ba3a583f0ca64",
+    "semantic_hash": ""
+  },
+  "web/tests/component/checkout-page.test.tsx": {
+    "mtime": 1798747087.552606,
+    "seen": 1798753784.018878,
+    "ast_hash": "2c42704a5db6d72c77e6b5ca9d4bfb6d",
+    "semantic_hash": ""
+  },
+  "web/tests/component/product-card.test.tsx": {
+    "mtime": 1798600729.324022,
+    "seen": 1798753784.0188787,
+    "ast_hash": "e6319779a27ad0ca201af79a07e231bf",
+    "semantic_hash": ""
+  },
+  "web/tests/component/skeleton-image.test.tsx": {
+    "mtime": 1798747087.5527112,
+    "seen": 1798753784.0188797,
+    "ast_hash": "4ccb10ea5fb5ff791a306173e056d5c6",
+    "semantic_hash": ""
+  },
+  "web/tests/integration/api-cep.test.ts": {
+    "mtime": 1798600697.3484445,
+    "seen": 1798753784.0188808,
+    "ast_hash": "b869b61091d807a25635b199d3e252af",
+    "semantic_hash": ""
+  },
+  "web/tests/integration/api-health.test.ts": {
+    "mtime": 1798600693.40725,
+    "seen": 1798753784.0188818,
+    "ast_hash": "352545ae09257384e707bf48989ed017",
+    "semantic_hash": ""
+  },
+  "web/tests/integration/api-orders.test.ts": {
+    "mtime": 1798600695.3163443,
+    "seen": 1798753784.0188828,
+    "ast_hash": "3c9ae019a1d32da42523edab2f0219ce",
+    "semantic_hash": ""
+  },
+  "web/tests/integration/api-products.test.ts": {
+    "mtime": 1798600694.360297,
+    "seen": 1798753784.018884,
+    "ast_hash": "ed1edfebe344205cb9628000c6b6a184",
+    "semantic_hash": ""
+  },
+  "web/tests/integration/api-quotes.test.ts": {
+    "mtime": 1798600696.4153984,
+    "seen": 1798753784.018885,
+    "ast_hash": "e59936b7dc94d07d5ccaf9f842a66b67",
+    "semantic_hash": ""
+  },
+  "web/tests/setup.ts": {
+    "mtime": 1798580344.4993408,
+    "seen": 1798753784.0188859,
+    "ast_hash": "3709e3aa95abf0544678f0f2d9b46702",
+    "semantic_hash": ""
+  },
+  "web/tests/unit/catalog-seed.test.ts": {
+    "mtime": 1798600690.3170974,
+    "seen": 1798753784.0188868,
+    "ast_hash": "b2b197d35076624746851624a9e8ab0f",
+    "semantic_hash": ""
+  },
+  "web/tests/unit/catalog-service.test.ts": {
+    "mtime": 1798600692.354198,
+    "seen": 1798753784.0188882,
+    "ast_hash": "8b57d3f386a4d0f95eb9c75b3c2be00c",
+    "semantic_hash": ""
+  },
+  "web/tests/unit/cep-address.test.ts": {
+    "mtime": 1798600691.4711545,
+    "seen": 1798753784.0188892,
+    "ast_hash": "6e6a74e20d4f810c7e4bb4853717ccf6",
+    "semantic_hash": ""
+  },
+  "web/tests/unit/session.test.ts": {
+    "mtime": 1798747095.2238214,
+    "seen": 1798753784.0188901,
+    "ast_hash": "b45d8c56769acc7d1501358c05ad27ec",
+    "semantic_hash": ""
+  },
+  "web/tests/unit/site-config.test.ts": {
+    "mtime": 1798600689.381955,
+    "seen": 1798753784.0188916,
+    "ast_hash": "4081aea1d0af22fdd8faf48148950997",
+    "semantic_hash": ""
+  },
+  "web/tsconfig.json": {
+    "mtime": 1798580529.0140765,
+    "seen": 1798753784.0188925,
+    "ast_hash": "2e710af958bc275b18051dcc2001a9d7",
+    "semantic_hash": ""
+  },
+  "web/vitest.config.ts": {
+    "mtime": 1798600855.670256,
+    "seen": 1798753784.0188932,
+    "ast_hash": "e773580b03331d584e50cb5798d76dee",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1798748603.650366,
+    "seen": 1798753784.0188947,
+    "ast_hash": "17be0da45f933b7ee6a890b101140d1c",
+    "semantic_hash": ""
+  },
+  "spec/00-dossie.md": {
+    "mtime": 1798580215.8089933,
+    "seen": 1798753784.0188973,
+    "ast_hash": "80c8c5fead613d258347b5d254e413e1",
+    "semantic_hash": ""
+  },
+  "spec/4p-software.md": {
+    "mtime": 1798580215.8769968,
+    "seen": 1798753784.0188987,
+    "ast_hash": "252b737b014677061cfacf677fb2f67d",
+    "semantic_hash": ""
+  },
+  "spec/paleta-proporcao-aurea.md": {
+    "mtime": 1798598881.6408274,
+    "seen": 1798753784.0188997,
+    "ast_hash": "7c7acfdb929f59b9d86f955207c5cce1",
+    "semantic_hash": ""
+  },
+  "spec/plano-conversao.md": {
+    "mtime": 1798580215.9940026,
+    "seen": 1798753784.0189006,
+    "ast_hash": "7b40a5cec63f4e9f67b3ce202a583c20",
+    "semantic_hash": ""
+  },
+  "web/docker-compose.yml": {
+    "mtime": 1798580575.4358547,
+    "seen": 1798753784.0189016,
+    "ast_hash": "0b4846abb8d26558ef33bc9e63997e82",
+    "semantic_hash": ""
+  },
+  "web/app/apple-icon.png": {
+    "mtime": 1798599265.8408356,
+    "seen": 1798753784.0189025,
+    "ast_hash": "c1b777a2039ee428d7232eb6e36de098",
+    "semantic_hash": ""
+  },
+  "web/app/icon.png": {
+    "mtime": 1798599265.830835,
+    "seen": 1798753784.0189035,
+    "ast_hash": "0364ad5cef4e0cd68770ff3a87fc4a15",
+    "semantic_hash": ""
+  },
+  "web/public/hero-biotratos.webp": {
+    "mtime": 1798600371.8193882,
+    "seen": 1798753784.018905,
+    "ast_hash": "1946c1c207fe95298f6940407c156cc4",
+    "semantic_hash": ""
+  },
+  "web/public/icon-512.png": {
+    "mtime": 1798600544.1131923,
+    "seen": 1798753784.0189056,
+    "ast_hash": "2fc4dbb4e0f9b5ecb5eeb1e2c990709b",
+    "semantic_hash": ""
+  },
+  "web/public/logo-biotratos.png": {
+    "mtime": 1798598635.6016545,
+    "seen": 1798753784.0189068,
+    "ast_hash": "d9019858ed1aaac4340203cdfc348471",
+    "semantic_hash": ""
+  },
+  "web/public/products/cabelo-tonico.webp": {
+    "mtime": 1798600373.07645,
+    "seen": 1798753784.0189075,
+    "ast_hash": "b74eadae62eb02e5b596dfc4589e67ed",
+    "semantic_hash": ""
+  },
+  "web/public/products/capsulas-verde.webp": {
+    "mtime": 1798600374.1945052,
+    "seen": 1798753784.018909,
+    "ast_hash": "b351ced0871b448d4cb7ebfb535ccf01",
+    "semantic_hash": ""
+  },
+  "web/public/products/manipulacao-receita.webp": {
+    "mtime": 1798600375.1135507,
+    "seen": 1798753784.0189097,
+    "ast_hash": "07d6f9847a792ba0bfd010c94bb094a2",
+    "semantic_hash": ""
+  },
+  "web/public/products/pes-solucao.webp": {
+    "mtime": 1798600376.215605,
+    "seen": 1798753784.0189106,
+    "ast_hash": "a07b7ed6d1500d2bf30f8d375cfdb569",
+    "semantic_hash": ""
+  },
+  "web/public/products/rosto-creme.webp": {
+    "mtime": 1798600377.3226595,
+    "seen": 1798753784.0189118,
+    "ast_hash": "a5780a436d3fdf99b07fc52fd8bf6681",
+    "semantic_hash": ""
+  },
+  "web/public/products/rosto-serum.webp": {
+    "mtime": 1798600377.819684,
+    "seen": 1798753784.0189126,
+    "ast_hash": "c2534605b296b708384dd617632457e7",
+    "semantic_hash": ""
+  }
+}
