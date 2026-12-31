@@ -74,7 +74,7 @@ describe("CepAddressFields", () => {
     await user.type(cepInput, "0");
 
     await waitFor(() => {
-      expect(screen.getByLabelText(/^Rua \/ Avenida/i)).toHaveValue(
+      expect(screen.getByLabelText(/^Logradouro/i)).toHaveValue(
         "Av. Quatorze de Dezembro",
       );
     });
@@ -124,7 +124,7 @@ describe("CepAddressFields", () => {
     await user.type(cepInput, "07700170");
 
     await waitFor(() => {
-      expect(screen.getByLabelText(/^Rua \/ Avenida/i)).toHaveValue(
+      expect(screen.getByLabelText(/^Logradouro/i)).toHaveValue(
         "Av. Quatorze de Dezembro",
       );
     });
@@ -134,7 +134,7 @@ describe("CepAddressFields", () => {
     await user.type(cepInput, "01310100");
 
     await waitFor(() => {
-      expect(screen.getByLabelText(/^Rua \/ Avenida/i)).toHaveValue(
+      expect(screen.getByLabelText(/^Logradouro/i)).toHaveValue(
         "Av. Paulista",
       );
     });
@@ -166,20 +166,22 @@ describe("CepAddressFields", () => {
 
     render(<CepHarness compact />);
 
-    // Full fields are hidden initially in compact mode
-    expect(screen.queryByLabelText(/^Rua \/ Avenida/i)).not.toBeInTheDocument();
-
     await user.type(screen.getByLabelText(/^CEP/i), "07700170");
 
     await waitFor(() => {
-      expect(screen.getByText("Av. Quatorze de Dezembro")).toBeInTheDocument();
+      expect(screen.getByLabelText(/^Logradouro/i)).toHaveValue(
+        "Av. Quatorze de Dezembro",
+      );
     });
-    expect(screen.getByText("Centro • Caieiras - SP")).toBeInTheDocument();
-    expect(screen.queryByLabelText(/^Rua \/ Avenida/i)).not.toBeInTheDocument();
 
-    await user.click(screen.getByRole("button", { name: /Editar/i }));
+    await user.click(screen.getByRole("button", { name: /Concluir edição/i }));
+    expect(screen.getByTestId("cep-address-compact")).toHaveTextContent(
+      "Av. Quatorze de Dezembro",
+    );
 
-    expect(screen.getByLabelText(/^Rua \/ Avenida/i)).toHaveValue(
+    await user.click(screen.getByRole("button", { name: /Alterar/i }));
+
+    expect(screen.getByLabelText(/^Logradouro/i)).toHaveValue(
       "Av. Quatorze de Dezembro",
     );
     expect(screen.getByLabelText(/^Bairro/i)).toHaveValue("Centro");
@@ -200,10 +202,14 @@ describe("CepAddressFields", () => {
     await user.type(screen.getByLabelText(/^CEP/i), "99999999");
 
     await waitFor(() => {
-      expect(screen.getByText("CEP não encontrado.")).toBeInTheDocument();
+      expect(
+        screen.getByText(
+          "Não foi possível consultar o CEP agora. Preencha manualmente.",
+        ),
+      ).toBeInTheDocument();
     });
 
-    expect(screen.getByLabelText(/^Rua \/ Avenida/i)).toBeInTheDocument();
+    expect(screen.getByLabelText(/^Logradouro/i)).toBeInTheDocument();
     expect(screen.getByLabelText(/^Bairro/i)).toBeInTheDocument();
     expect(screen.getByLabelText(/^Cidade/i)).toBeInTheDocument();
     expect(screen.getByLabelText(/^UF/i)).toBeInTheDocument();
@@ -220,11 +226,13 @@ describe("CepAddressFields", () => {
 
     await waitFor(() => {
       expect(
-        screen.getByText("Erro ao consultar CEP. Preencha manualmente."),
+        screen.getByText(
+          "Não foi possível consultar o CEP agora. Preencha manualmente.",
+        ),
       ).toBeInTheDocument();
     });
 
-    expect(screen.getByLabelText(/^Rua \/ Avenida/i)).toBeInTheDocument();
+    expect(screen.getByLabelText(/^Logradouro/i)).toBeInTheDocument();
   });
 
   it("formats full address string correctly", () => {

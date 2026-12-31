@@ -23,7 +23,7 @@
     "db:status": "docker compose ps"
   },
   "dependencies": {
-    "@opalacorp/ametista": "^0.1.2",
+    "@opalacorp/ametista": "^0.2.1",
     "lucide-react": "^1.59.0",
     "mongodb": "^7.0.0",
     "next": "16.4.6",

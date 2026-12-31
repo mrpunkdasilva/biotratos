@@ -257,7 +257,7 @@ describe("BiotratosCheckoutPage", () => {
     await user.type(screen.getByLabelText(/^CEP/i), "07700170");
 
     await waitFor(() => {
-      expect(screen.getByLabelText(/^Rua \/ Avenida/i)).toHaveValue(
+      expect(screen.getByLabelText(/^Logradouro/i)).toHaveValue(
         "Av. Quatorze de Dezembro",
       );
     });
