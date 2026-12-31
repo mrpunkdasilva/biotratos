@@ -1,6 +1,6 @@
 # Biotratos
 
-Conversion landing page, compounding pharmacy e-commerce, and prescription quote flow built for **Biotratos Farmacia de Manipulacao** (Caieiras, SP).
+Conversion landing page, compounding pharmacy e-commerce, and prescription quote flow built for **Biotratos Farmacia de Manipulacao**.
 
 This project uses **Next.js 16** (App Router), **MongoDB 7** with **Docker Compose**, **Tailwind CSS v4**, and the **`@opalacorp/ametista`** design system.
 
