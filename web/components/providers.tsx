@@ -8,6 +8,8 @@ import {
   ToastProvider,
 } from "@opalacorp/ametista";
 
+import { AuthProvider } from "@/components/auth-provider";
+
 /**
  * Biotratos theme tokens derived from public/logo-biotratos.png
  * using Golden Ratio (phi = 1.618) proportion: 61.8% warm neutrals,
@@ -35,9 +37,11 @@ const BIOTRATOS_THEME_TOKENS: ThemeTokens = {
 export function Providers({ children }: { children: ReactNode }) {
   return (
     <AmetistaProvider tokens={BIOTRATOS_THEME_TOKENS} lang="pt-BR">
-      <CartProvider>
-        <ToastProvider>{children}</ToastProvider>
-      </CartProvider>
+      <AuthProvider>
+        <CartProvider>
+          <ToastProvider>{children}</ToastProvider>
+        </CartProvider>
+      </AuthProvider>
     </AmetistaProvider>
   );
 }

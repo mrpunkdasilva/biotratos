@@ -4,6 +4,7 @@ import type {
   BiotratosProduct,
   OrderRecord,
   PrescriptionQuoteRecord,
+  UserRecord,
 } from "./types";
 
 const MONGODB_URI =
@@ -98,4 +99,9 @@ export async function getAnalyticsCollection(): Promise<
 > {
   const db = await getDb();
   return db.collection<AnalyticsEventRecord>("analytics_events");
+}
+
+export async function getUsersCollection(): Promise<Collection<UserRecord>> {
+  const db = await getDb();
+  return db.collection<UserRecord>("users");
 }

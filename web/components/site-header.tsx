@@ -19,7 +19,8 @@ import {
   Stack,
   useCart,
 } from "@opalacorp/ametista";
-import { FileText, Menu, MessageCircle } from "lucide-react";
+import { FileText, LogIn, LogOut, Menu, MessageCircle, User } from "lucide-react";
+import { useAuth } from "@/components/auth-provider";
 import { formatBrl } from "@/lib/format";
 import { SITE_CONFIG, buildWhatsAppUrl } from "@/lib/site-config";
 
@@ -40,6 +41,7 @@ export function SiteHeader({ onOpenCart: _onOpenCart }: SiteHeaderProps) {
   const pathname = usePathname();
   const router = useRouter();
   const cart = useCart();
+  const auth = useAuth();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const handleCartAction = () => {
@@ -160,6 +162,31 @@ export function SiteHeader({ onOpenCart: _onOpenCart }: SiteHeaderProps) {
             <Divider />
 
             <Stack space={2}>
+              {auth?.user ? (
+                <Button
+                  variant="tertiary"
+                  className="w-full"
+                  onClick={async () => {
+                    await auth.logout();
+                    setMobileMenuOpen(false);
+                  }}
+                >
+                  <LogOut className="size-4" aria-hidden="true" />
+                  Sair ({auth.user.name.split(" ")[0]})
+                </Button>
+              ) : (
+                <Button
+                  variant="tertiary"
+                  className="w-full"
+                  onClick={() => {
+                    setMobileMenuOpen(false);
+                    router.push("/login");
+                  }}
+                >
+                  <LogIn className="size-4" aria-hidden="true" />
+                  Entrar / Criar conta
+                </Button>
+              )}
               <Button
                 variant="secondary"
                 className="w-full"
@@ -225,6 +252,28 @@ export function SiteHeader({ onOpenCart: _onOpenCart }: SiteHeaderProps) {
             <MessageCircle className="size-4" aria-hidden="true" />
             WhatsApp
           </Button>
+          {auth?.user ? (
+            <Button
+              variant="tertiary"
+              size="sm"
+              onClick={() => void auth.logout()}
+              className="hidden md:inline-flex"
+            >
+              <User className="size-4" aria-hidden="true" />
+              {auth.user.name.split(" ")[0]}
+              <LogOut className="size-3.5" aria-hidden="true" />
+            </Button>
+          ) : (
+            <Button
+              variant="tertiary"
+              size="sm"
+              onClick={() => router.push("/login")}
+              className="hidden md:inline-flex"
+            >
+              <LogIn className="size-4" aria-hidden="true" />
+              Entrar
+            </Button>
+          )}
           <CartButton
             items={(cart?.items ?? []).map((item) => ({
               ...item,

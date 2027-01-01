@@ -93,3 +93,22 @@ export interface AnalyticsEventRecord extends AnalyticsEventInput {
   sessionId: string;
   timestamp: string;
 }
+
+export type UserRole = "customer" | "admin";
+
+export interface UserRecord {
+  id: string;
+  name: string;
+  email: string;
+  role: UserRole;
+  passwordHash: string;
+  createdAt: string;
+}
+
+export interface PublicUser {
+  id: string;
+  name: string;
+  email: string;
+  role: UserRole;
+  createdAt: string;
+}
